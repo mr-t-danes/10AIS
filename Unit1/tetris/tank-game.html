@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Battle Game</title>
+    <link rel="stylesheet" href="tank-game.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>Tank Battle</h1>
+            <div class="score-board">
+                <div>Score: <span id="score">0</span></div>
+                <div>Lives: <span id="lives">3</span></div>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="controls">
+            <p>Use WASD to move, SPACE to shoot</p>
+            <button id="startBtn">Start Game</button>
+            <button id="pauseBtn">Pause</button>
+        </div>
+    </div>
+    <script src="tank-game.js"></script>
+</body>
+</html>

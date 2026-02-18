@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Futuristic Tetris</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="wrap">
+		<header>
+			<h1>Futuristic Tetris</h1>
+			<div class="hud">
+				<div class="stat">Score<br><span id="score">0</span></div>
+				<div class="stat">Lines<br><span id="lines">0</span></div>
+				<div class="stat">Level<br><span id="level">1</span></div>
+			</div>
+		</header>
+
+		<main>
+			<canvas id="game" width="240" height="480"></canvas>
+			<aside>
+				<div class="panel">
+					<h3>Next</h3>
+					<canvas id="next" width="120" height="120"></canvas>
+				</div>
+				<div class="controls">
+					<button id="start">Start</button>
+					<button id="pause">Pause</button>
+					<button id="sound">Sound: On</button>
+				</div>
+				<p class="help">← → move  •  ↑ rotate  •  ↓ soft drop  •  Space hard drop</p>
+			</aside>
+		</main>
+
+		<footer>
+			<small>Built with canvas — neon glow effects</small>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
